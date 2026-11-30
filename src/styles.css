@@ -1,0 +1,18 @@
+/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+@import "primeicons/primeicons.css";
+
+:root {
+    --primary-color: #813B54;
+    --secondary-color: #C5A36B;
+    --background-color: #FFF9F2;
+    --accent-color: #F3DCE4;
+    --text-color: #302629;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
